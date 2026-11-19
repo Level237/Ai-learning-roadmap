@@ -5,8 +5,23 @@
     "category": "horaires"
   },
   {
-    "question": "Comment nous contacter ?",
-    "answer": "Nous sommes à l'entree charlie.",
-    "category": "horaires"
+    "question": "Comment prendre rendez-vous ?",
+    "answer": "Vous pouvez prendre rendez-vous par téléphone au 237 6XX XX XX XX ou via notre site web.",
+    "category": "rendez-vous"
+  },
+  {
+    "question": "Acceptez-vous la CNPS ?",
+    "answer": "Oui, nous acceptons la CNPS et la plupart des mutuelles.",
+    "category": "paiement"
+  },
+  {
+    "question": "Quels sont vos tarifs ?",
+    "answer": "Nos tarifs varient selon la prestation. La consultation de base est à 5000 FCFA.",
+    "category": "tarifs"
+  },
+  {
+    "question": "Où êtes-vous situés ?",
+    "answer": "Nous sommes situés à Douala, quartier Akwa, rue de la Liberté.",
+    "category": "localisation"
   }
 ]

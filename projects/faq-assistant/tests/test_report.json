@@ -1,0 +1,35 @@
+{
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "details": [
+    {
+      "id": 1,
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "status": "PASS"
+    }
+  ]
+}
