@@ -5,7 +5,7 @@ from app.config import Config
 def create_gemini_client()->genai.Client:
     
     
-    return genai.Client(Config.GOOGLE_API_KEY)
+    return genai.Client(api_key=Config.GOOGLE_API_KEY)
 
 def generate_faq_response(client:genai.Client,prompt:str)->FAQResponse:
     

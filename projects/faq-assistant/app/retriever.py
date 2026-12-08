@@ -1,5 +1,5 @@
 from pathlib import Path
-from config import Config
+from app.config import Config
 import json
 
 def load_faq(path:Path)->list[dict]:
