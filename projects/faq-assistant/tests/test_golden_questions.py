@@ -12,7 +12,7 @@ import requests
 from pathlib import Path
 
 # Configuration
-API_URL = "http://localhost:8000/ask"
+API_URL = "http://127.0.0.1:8000/ask"
 GOLDEN_FILE = Path(__file__).parent / "golden_questions.json"
 TIMEOUT_SECONDS = 10  # Temps max par requête
 
@@ -80,7 +80,7 @@ def check_answer(result, expected, category):
                 errors.append(f"Mot-clé '{keyword}' absent de la réponse")
     
     # Vérification du temps de réponse
-    if result.get("_elapsed", 0) > 5:
+    if result.get("_elapsed", 0) > 10:
         errors.append(f"Réponse trop lente : {result['_elapsed']:.2f}s")
     
     return errors

@@ -1,5 +1,5 @@
-from pydantic import BaseModel, Field
-
+from pydantic import BaseModel, Field,model_validator
+from typing import Literal,Self
 class FAQResponse(BaseModel):
     question: str = Field(description="La question posée par l'utilisateur")
     answer: str = Field(description="La réponse trouvée dans la FAQ")
@@ -9,10 +9,12 @@ class FAQResponse(BaseModel):
     needs_human: bool = Field(
     description="True si la question ne peut pas être traitée automatiquement"
     )
-    human_reason: str = Field(
-    default="",
-    description="Raison du transfert humain (out_of_scope, missing_info, security_alert)"
-)
+    human_reason: Literal["missing_info","out_of_scope","secuity_alert"] | None = None
+    
+    @model_validator(mode="after")
+    def checkValidationHuman(self)->Self:
+        if self.needs_human and self.human_reason:
+            print("Impossible...")
 
 class QuestionRequest(BaseModel):
     question: str = Field(description="La question posée par l'utilisateur")
