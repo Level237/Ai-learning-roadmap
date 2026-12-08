@@ -9,12 +9,14 @@ class FAQResponse(BaseModel):
     needs_human: bool = Field(
     description="True si la question ne peut pas être traitée automatiquement"
     )
-    human_reason: Literal["missing_info","out_of_scope","secuity_alert"] | None = None
+    human_reason: Literal["missing_info","out_of_scope","security_alert"] | None = None
     
     @model_validator(mode="after")
     def checkValidationHuman(self)->Self:
-        if self.needs_human and self.human_reason:
-            print("Impossible...")
+        if self.needs_human and self.human_reason is None:
+            raise ValueError("Impossible")
+        
+        return self
 
 class QuestionRequest(BaseModel):
     question: str = Field(description="La question posée par l'utilisateur")
