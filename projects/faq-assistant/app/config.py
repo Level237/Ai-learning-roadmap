@@ -12,4 +12,5 @@ class Config():
     MODEL_NAME : str = "gemini-2.5-flash"
     TEMPERATURE : float = 0.2
     FAQ_DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "faq_data.json"
+    DATABASE_URL :str = os.getenv("DATABASE_URL")
     
