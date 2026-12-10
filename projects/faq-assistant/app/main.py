@@ -63,5 +63,5 @@ async def ask_question(question_request: QuestionRequest):
             
         return response
     except Exception as e :
-        raise HTTPException(status_code=500,detail="Error")
+        raise HTTPException(status_code=500,detail=str(e))
 

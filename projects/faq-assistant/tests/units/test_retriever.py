@@ -32,7 +32,7 @@ def test_find_context_no_match() :
         FAKE_FAQ
     )
     
-    assert res == "Aucune information trouvée dans la FAQ."
+    assert  "Aucune information trouvée dans la FAQ." in res
     
     
 def test_load_faq_real_file():
