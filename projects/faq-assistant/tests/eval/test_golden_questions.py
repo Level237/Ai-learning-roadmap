@@ -32,7 +32,9 @@ def test_golden_question(client, case):
     
         data = FAQResponse.model_validate(res.json())
     # 4. Vérifie needs_human, human_reason et les mots-clés attendus dans answer
-    
+
+        if not case["expected_needs_human"]:
+                assert ".md" in data.source
         assert data.needs_human is case["expected_needs_human"]
         assert data.human_reason == case["expected_human_reason"]
         
@@ -41,4 +43,7 @@ def test_golden_question(client, case):
             
     finally:
         time.sleep(4)
+
+    
+    
     
